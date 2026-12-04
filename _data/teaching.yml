@@ -3,6 +3,11 @@
   years: ["2022–present"]
   institution: "University of Bern"
 
+- course: "Software Engineering"
+  role: "Designed and gave the lecture “LLMs, Agents and Agentic Software Engineering”"
+  years: [2026]
+  institution: "University of Bern"
+
 - course: "Programmieren 2 (P2)"
   role: "Occasional lecture and exercise substitute"
   years: [2025, 2026]
