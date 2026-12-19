@@ -15,11 +15,11 @@
 
 - title: "CandyMerge: CI/CD as Oracle for Candidate-Driven Merge Conflict Resolution"
   authors: "Alexander Boll, Manuel Ohrndorf, Timo Kehrer"
-  venue: "Preprint"
-  year: 2026
-  date: "2026-11-19"
-  type: other
-  status: preprint
+  venue: "ICSE"
+  year: 2027
+  date: ""
+  type: conference
+  status: accepted
   pdf: "publications/CandyMerge_CICD_as_Oracle_for_Candidate-Driven_Merge_Conflict_Resolution.pdf"
   bib: "publications/CandyMerge_CICD_as_Oracle_for_Candidate-Driven_Merge_Conflict_Resolution.bib"
   abstract:
